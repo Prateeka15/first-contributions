@@ -32,6 +32,7 @@ Venkateswaran
 - [Nandakishore] (https://github.com/kishore1422)
 - Muskan
   [Arnav8452](https://github.com/Arnav8452)
+-[Prateeka](https://github.com/Prateeka15)
 -[Samveg Jain](https://github.com/samvegjain13)
   [Rupesh Agarwal](https://github.com/rupesh1285)
 -[Ayushsharma832](https://github.com/Ayushsharma832)
